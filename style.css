@@ -1,0 +1,12 @@
+html {
+    height: 100%;
+    width: 100%;
+}
+
+h1, h2 {
+        font-family: Helvetica, san-serif;
+}
+
+p {
+    font-family: Aptos, Arial, Helvetica, sans-serif;
+}
